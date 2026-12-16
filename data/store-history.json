@@ -752,5 +752,31 @@
    "orders": 405,
    "hours": 104.45
   }
+ },
+ "12/15/2026": {
+  "74394": {
+   "name": "Philadelphia",
+   "sales": 6706.63,
+   "orders": 405,
+   "hours": 103.98
+  },
+  "74318": {
+   "name": "Pontotoc",
+   "sales": 6048.91,
+   "orders": 357,
+   "hours": 98.08
+  },
+  "75041": {
+   "name": "Tupelo",
+   "sales": 4324.31,
+   "orders": 271,
+   "hours": 93.25
+  },
+  "74538": {
+   "name": "West Point",
+   "sales": 5908.64,
+   "orders": 393,
+   "hours": 90.4
+  }
  }
 }
