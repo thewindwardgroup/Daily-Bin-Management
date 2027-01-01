@@ -4,6 +4,7 @@ Two 1920×1080 TV scoreboards (scale to any screen, reload every 30 min), served
 
 - **Bin Management** — https://thewindwardgroup.github.io/Daily-Bin-Management/ (`index.html`)
 - **Store Performance** — https://thewindwardgroup.github.io/Daily-Bin-Management/store/ (`store/index.html`)
+- **SMG Store Comparison** — https://thewindwardgroup.github.io/Daily-Bin-Management/smg/ (`smg/index.html`, rebuilt whole by `scripts/build_smg.py` from the SMG comparison report and `scripts/smg_template.html`)
 
 Each page carries its data in an embedded `<script type="application/json">` block. The scripts below
 replace only that block, so the pages themselves never change.
